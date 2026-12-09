@@ -1,20 +1,20 @@
 {
-  "name": "setfit",
-  "package": "setfit",
-  "version": "1.0.0",
-  "title": "مكتبة setfit — مكتبة setfit للغة APL للغة APL",
-  "description": "مكتبة setfit للغة APL. كلمات عربية للغة APL تلف حزمة setfit.",
-  "entry": "setfit_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "setfit"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "setfit"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-setfit"
+ "name": "setfit",
+ "package": "setfit",
+ "version": "1.0.0",
+ "title": "مكتبة setfit للغة APL",
+ "description": "مكتبة setfit للغة APL. كلمات عربية للغة APL تلف حزمة setfit.",
+ "entry": "setfit_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "setfit"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "setfit"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-setfit"
 }
