@@ -3,7 +3,7 @@
  "package": "setfit",
  "version": "1.0.0",
  "title": "مكتبة setfit للغة APL",
- "description": "مكتبة setfit للغة APL. كلمات عربية للغة APL تلف حزمة setfit.",
+ "description": "تعلّم من أمثلة قليلة بأسماء عربية: البيانات والتصدير.",
  "entry": "setfit_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
