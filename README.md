@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة setfit للغة APL
 
 مكتبة setfit للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `setfit`.
